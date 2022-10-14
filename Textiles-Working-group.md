@@ -4,4 +4,7 @@ Here you can find documentation regarding various aspects of the textiles workin
 # Meetings
 
 
-# 
+# Mini-investigations 
+
+
+# Blogposts
