@@ -1,4 +1,3 @@
-# Data Science and Digital Humanities 
 
 ## Technical infrastructure and data management strategy
 
@@ -8,7 +7,7 @@
 * Responsive Openness statement
 
 
-### Mini-investigations documentation
+## Mini-investigations documentation
 
 * Mini-investigation reporting checklist : Ensure your fill out the [mini-investigation reporting checklist](https://github.com/Congruence-Engine/documentation/blob/main/data_management/mini-investigation_reporting_checklist.md) as a feasibility step, before embarking on a mini-investigation
 
